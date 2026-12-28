@@ -238,3 +238,39 @@ Links
   <br><br>
   Compare. Calculate. Verify. Document.
 </p>
+
+
+---
+
+## Project Screenshots
+
+The following screenshots showcase the MITHAQ-Lab prototype and its main interface and workflow.
+
+<p align="center">
+  <img src="./Screenshot_٢٠٢٦١٢٢٩-٠٢٠٥٢٢.png" width="48%" />
+  <img src="./Screenshot_٢٠٢٦١٢٢٩-٠٢٠٥٢٨.png" width="48%" />
+</p>
+
+<p align="center">
+  <img src="./Screenshot_٢٠٢٦١٢٢٩-٠٢٠٥٤٨.png" width="48%" />
+  <img src="./Screenshot_٢٠٢٦١٢٢٩-٠٢٠٥٥٦.png" width="48%" />
+</p>
+
+<p align="center">
+  <img src="./Screenshot_٢٠٢٦١٢٢٩-٠٢٠٦٠١.png" width="48%" />
+  <img src="./Screenshot_٢٠٢٦١٢٢٩-٠٢٠٦٠٥.png" width="48%" />
+</p>
+
+<p align="center">
+  <img src="./Screenshot_٢٠٢٦١٢٢٩-٠٢٠٦١٠.png" width="48%" />
+  <img src="./Screenshot_٢٠٢٦١٢٢٩-٠٢٠٦١٥.png" width="48%" />
+</p>
+
+<p align="center">
+  <img src="./Screenshot_٢٠٢٦١٢٢٩-٠٢٠٦٣٠.png" width="48%" />
+  <img src="./Screenshot_٢٠٢٦١٢٢٩-٠٢٠٦٣٤.png" width="48%" />
+</p>
+
+<p align="center">
+  <img src="./Screenshot_٢٠٢٦١٢٢٩-٠٢٠٦٣٦.png" width="65%" />
+</p>
